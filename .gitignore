@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local generated data
+data/products.db
+data/chroma_store/
+*.sqlite
+*.sqlite3
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+
+# Private prep / personal material
+interview_prep.md
+cv_flashcards.md
+4Mation_Interview_Prep_Guide.docx
+build_interview_prep_docx.py
+quicklook/
+*.docx
+
+# Temporary files
+tmp/
+logs/
+*.log
